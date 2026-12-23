@@ -1,0 +1,70 @@
+{
+  "name": "@agh-plugin-hub/schemas",
+  "version": "0.5.0",
+  "description": "Portable bundle, profile and Hub API schemas for AGH plugins, exposed as local validation tools",
+  "keywords": [
+    "agnes-plugin",
+    "schema",
+    "manifest",
+    "profile",
+    "validator",
+    "hub"
+  ],
+  "homepage": "https://dshpluginhub.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pax-beehive/dsh-hub-cli.git",
+    "directory": "packages/schemas"
+  },
+  "bugs": {
+    "url": "https://github.com/pax-beehive/dsh-hub-cli/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=20"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Plugin Hub schemas",
+          "summary": "Validate bundle manifests, Hub listings, plugin records and preset records offline.",
+          "description": "Ports the upstream schema package into fourteen read-only AGH tools covering every published schema: package and profile manifests, Hub listings, install sources, version records, publisher metadata, plugin capabilities, security assessments, plugin records, preset drafts and releases, preset records and catalog rows, and both search response envelopes, plus a schema catalog. Every check runs locally with no network access and no filesystem writes; failures return readable field-level issues instead of throwing.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "插件 Hub 模式校验",
+              "summary": "离线校验 bundle 清单、Hub 列表草稿、插件记录与预设记录。",
+              "description": "把上游 schema 包转换为十四个只读 AGH 工具，覆盖全部已发布模式：包清单与 profile 清单、Hub 列表草稿、安装来源、版本记录、发布者元数据、插件能力清单、安全评估、插件记录、预设草稿与发布、预设记录与目录行，以及两种搜索结果信封，并提供模式目录。全部校验在本地完成，不联网、不写文件；校验失败返回可读的字段级问题而不是抛错。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Plugin Hub schemas",
+      "summary": "Offline schema validation for manifests, Hub listings, plugin records and preset records.",
+      "description": "Fourteen read-only tools that validate the portable payload shapes downstream of the upstream schema package: manifests, listings, install sources, version records, publisher metadata, capabilities, security assessments, plugin records, preset drafts, releases, preset records, catalog rows and both search envelopes, plus a catalog tool describing every accepted field. All validation is local: no network calls, no file writes, readable field-level issues on failure."
+    }
+  }
+}
