@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "@agh-plugin-hub/schemas",
+  "canonicalId": "npm:@dsh-plugin-hub/schemas@0.5.0",
+  "sourceDigest": "sha256:f927143de685e3e38cd0a836d5d576027e3ff1f02326312a9551e16341596685",
+  "candidateDigest": "sha256:cbbdee95f57a71fa3d8abca64c7020808f3900f150bfb932840dabe9f760978d"
+}
